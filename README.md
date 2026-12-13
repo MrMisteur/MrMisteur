@@ -13,7 +13,7 @@ Attends, attends ! Pourquoi tu lis ça, toi ? Tu veux mon Snap ou quoi ?👀🫦
 
 | Projet | Description | 
 | :--- | :--- | 
-| **Mika-et-Brabus** | En préparation/développement « Ce sont deux bots avec une IA intégrée, avec chacun des personnalités atypiques. » |
+| **Mika-et-Brabus** | Fondateur de 2 bots encore en beta surment encore beaucoup de bug https://github.com/MrMisteur/Mika-et-Brabus  |
 ---
 
 ### 🛠️ 
