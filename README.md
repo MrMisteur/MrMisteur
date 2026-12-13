@@ -23,7 +23,7 @@ Deux bots Discord en français 🇫🇷 et en anglais 🇬🇧, encore en beta (
 
 | | 🖤 **Mika** | 🌴 **Brabus** |
 | :--- | :--- | :--- |
-| **Personnalité** | E-girl taquine, « entre potes » | Tonton antillais grande gueule et attachant |
+| **Personnalité** | E-girl taquine | Tonton antillais grande gueule et attachant |
 | **Son taf** | Gérer et faire vivre le serveur | Faire rire et faire jouer |
 | **Points forts** | Économie, niveaux et prestige, tickets, giveaways, modération | Une trentaine de jeux, tournois, records, mot du jour, course de yoles |
 | **IA** | Discussion, roasts, Kahoot générés, création de serveur | Discussion avec l'accent, clashs, résumés, traductions |
